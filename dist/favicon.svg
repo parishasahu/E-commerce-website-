@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Minimal luxury 'A' for AURA Atelier -->
+  <rect width="512" height="512" fill="#111111" />
+  <path d="M256 120 L140 400 H180 L215 310 H297 L332 400 H372 L256 120 Z M228 275 L256 195 L284 275 H228 Z" fill="#F4F3F0" />
+</svg>
